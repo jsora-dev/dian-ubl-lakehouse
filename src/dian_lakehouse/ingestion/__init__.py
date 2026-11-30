@@ -1,1 +1,53 @@
 """Idempotent XML parsing and Socrata TRM ingestion into Bronze DuckDB."""
+
+from dian_lakehouse.ingestion.models import (
+    CurrencyCode,
+    DocumentType,
+    DocumentTypeCode,
+    InvoiceLineModel,
+    PartyModel,
+    TaxSubtotalModel,
+    UblDocumentModel,
+    WithholdingSchemeCode,
+    WithholdingTaxModel,
+    compute_dian_dv,
+    round_currency,
+)
+from dian_lakehouse.ingestion.ubl_parser import (
+    CREDIT_NOTE_ROOT_TAG,
+    INVOICE_ROOT_TAG,
+    UBL_CAC_NS,
+    UBL_CBC_NS,
+    UBL_CREDIT_NOTE_NS,
+    UBL_INVOICE_NS,
+    UblIngestionError,
+    UblValidationError,
+    XmlParseError,
+    parse_ubl_xml_bytes,
+    parse_ubl_xml_file,
+)
+
+__all__ = [
+    "CREDIT_NOTE_ROOT_TAG",
+    "INVOICE_ROOT_TAG",
+    "UBL_CAC_NS",
+    "UBL_CBC_NS",
+    "UBL_CREDIT_NOTE_NS",
+    "UBL_INVOICE_NS",
+    "CurrencyCode",
+    "DocumentType",
+    "DocumentTypeCode",
+    "InvoiceLineModel",
+    "PartyModel",
+    "TaxSubtotalModel",
+    "UblDocumentModel",
+    "UblIngestionError",
+    "UblValidationError",
+    "WithholdingSchemeCode",
+    "WithholdingTaxModel",
+    "XmlParseError",
+    "compute_dian_dv",
+    "parse_ubl_xml_bytes",
+    "parse_ubl_xml_file",
+    "round_currency",
+]
