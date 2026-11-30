@@ -8,11 +8,16 @@ Estas reglas son de cumplimiento **estricto, permanente e innegociable** para to
 
 ---
 
-## 1. Protección de `main` y Respeto Estricto a GitHub Flow
+## 1. Protección de `main`, GitHub Flow y Protocolo Git y Pull Requests
 
-- **Prohibido trabajar sobre `main`:** Ningún agente debe crear commits, editar archivos estando posicionado en `main` ni sugerir comandos de push directo (`git push origin main` o `--force`).
-- **Ramas cortas por propósito:** Todo desarrollo se ejecuta sobre ramas derivadas de `main` con prefijos semánticos (`feat/`, `fix/`, `docs/`, `chore/`, `refactor/`, `test/`, `ci/`).
-- **Integración exclusiva vía Pull Request:** Todo cambio pasa por revisión del Auditor QA/Sec (`03-qa-sec-auditor`), validación humana en VS Code y apertura de Pull Request completando `.github/pull_request_template.md`.
+- **Prohibido trabajar sobre `main`:** Ningún agente debe crear commits, editar archivos estando posicionado en `main` ni ejecutar o sugerir comandos de push directo (`git push origin main` o `--force`).
+- **Ramas cortas por propósito:** Todo desarrollo se ejecuta sobre ramas secundarias derivadas de `main` con prefijos semánticos (`feat/`, `fix/`, `docs/`, `chore/`, `refactor/`, `test/`, `ci/`).
+- **Integración exclusiva vía Pull Request:** Todo cambio pasa por revisión del Auditor QA/Sec (`03-qa-sec-auditor`), validación humana y apertura de Pull Request completando `.github/pull_request_template.md`.
+
+### Protocolo Git y Pull Requests
+- **Operaciones permitidas solo en ramas secundarias:** Antigravity puede ejecutar `git checkout -b`, `git add`, `git commit` (*Conventional Commits*) y `git push -u origin <rama>` **únicamente en ramas secundarias** (prohibido tocar `main`).
+- **Verificación y confirmación obligatoria antes de commit/push:** Antes de cada `commit` o `push`, el agente **DEBE** mostrar `git status`, confirmar que no hay secretos ni datos reales/PII y esperar la confirmación explícita del usuario (`"sí, procede"`).
+- **Apertura manual de Pull Request (sin `gh` CLI):** El agente **NO** intenta crear Pull Requests vía CLI (`gh` / GitHub CLI); al finalizar el `git push`, entrega únicamente la URL directa de GitHub para que el usuario abra y fusione el Pull Request manualmente en el navegador.
 
 ---
 

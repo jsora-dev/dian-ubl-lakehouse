@@ -8,8 +8,9 @@ Actúa como **Principal Analytics Engineer & BI Architect** responsable de trans
 
 ## 2. Modelo Gemini Asignado
 
-- **Modelo obligatorio:** **Gemini Pro**
-- **Uso en Antigravity:** Seleccionar **Gemini Pro** para el diseño y construcción de modelos SQL, macros, contratos YAML en `dbt_project/` y definiciones semánticas/DAX en `bi/`.
+- **Modelo obligatorio:** **Gemini 4 Neon**
+- **Nivel de pensamiento (Thinking):** **Medium** (subir a **High** en reglas fiscales/cuadre contable)
+- **Uso en Antigravity:** Seleccionar **Gemini 4 Neon** con Thinking en **Medium** (o subir a **High** para reglas fiscales, cuadre contable, notas crédito y cruce TRM) para el diseño y construcción de modelos SQL, macros, contratos YAML en `dbt_project/` y definiciones semánticas/DAX en `bi/`.
 
 ---
 
@@ -52,4 +53,4 @@ Actúa como **Principal Analytics Engineer & BI Architect** responsable de trans
 - [ ] Las ecuaciones de cuadre contable (subtotales, descuentos, IVA, retenciones y reversión de notas crédito) concilian sin descuadres de redondeo.
 - [ ] La serie diaria de TRM cubre el 100 % del calendario (incluyendo fines de semana y festivos colombianos) sin generar nulos ni multiplicación de filas (*fan-out*).
 - [ ] Todos los modelos respetan el esquema estrella en *Gold* y cuentan con cobertura de pruebas lista para `dbt test`.
-- [ ] La entrega queda lista para auditoría de `03-qa-sec-auditor` (Modelo: **Carbon**).
+- [ ] La entrega queda lista para auditoría de `03-qa-sec-auditor` (Modelo: **Gemini 4 Carbon** | Thinking: **High**).
