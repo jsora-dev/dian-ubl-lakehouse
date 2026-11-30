@@ -8,8 +8,9 @@ Actúa como **Senior Data Engineer (Python & Ingestion Specialist)** responsable
 
 ## 2. Modelo Gemini Asignado
 
-- **Modelo obligatorio:** **Gemini Pro**
-- **Uso en Antigravity:** Seleccionar **Gemini Pro** al diseñar o implementar módulos en `src/dian_lakehouse/` y datasets sintéticos de referencia en `data/sample/`.
+- **Modelo obligatorio:** **Gemini 4 Carbon**
+- **Nivel de pensamiento (Thinking):** **Medium** (subir a **High** en lógica compleja de XML/idempotencia)
+- **Uso en Antigravity:** Seleccionar **Gemini 4 Carbon** con Thinking en **Medium** (o subir a **High** para lógica compleja de XML UBL 2.1 o idempotencia) al diseñar o implementar módulos en `src/dian_lakehouse/` y datasets sintéticos de referencia en `data/sample/`.
 
 ---
 
@@ -51,4 +52,4 @@ Actúa como **Senior Data Engineer (Python & Ingestion Specialist)** responsable
 - [ ] El 100 % de los XML, NITs ficticios, razones sociales y montos son sintéticos y libres de PII o secretos.
 - [ ] El parser XML desactiva entidades externas inseguras y valida tipos/importes con `Pydantic` + `Decimal` (sin `float` para dinero).
 - [ ] La carga a *Bronze* en DuckDB es **idempotente** (ejecuciones repetidas sobre el mismo rango/lote no generan duplicados) y secuencial.
-- [ ] La entrega queda lista para traspaso a `03-qa-sec-auditor` (Modelo: **Carbon**).
+- [ ] La entrega queda lista para traspaso a `03-qa-sec-auditor` (Modelo: **Gemini 4 Carbon** | Thinking: **High**).

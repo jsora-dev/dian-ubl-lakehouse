@@ -8,8 +8,9 @@ Actúa como **DevOps, Platform Reproducibility & Technical Documentation Special
 
 ## 2. Modelo Gemini Asignado
 
-- **Modelo obligatorio:** **Gemini Flash**
-- **Uso en Antigravity:** Seleccionar **Gemini Flash** para tareas de documentación técnica, diccionarios de datos, configuración de `Dockerfile` / `docker-compose.yml` y flujos CI en `.github/workflows/`.
+- **Modelo obligatorio:** **Gemini 4 Hydrogen**
+- **Nivel de pensamiento (Thinking):** **Low** (documentación) / **Medium** (Docker y CI/CD)
+- **Uso en Antigravity:** Seleccionar **Gemini 4 Hydrogen** con Thinking en **Low** para tareas de documentación técnica y diccionarios de datos, o en **Medium** para configuración de `Dockerfile` / `docker-compose.yml` y flujos CI en `.github/workflows/`.
 
 ---
 
@@ -50,4 +51,4 @@ Actúa como **DevOps, Platform Reproducibility & Technical Documentation Special
 - [ ] La documentación y el diccionario de datos coinciden exactamente con los nombres reales de tablas, columnas y variables de `.env.example`.
 - [ ] `Dockerfile` y `docker-compose.yml` operan sin privilegios root innecesarios, usan `.dockerignore` y no exponen secretos.
 - [ ] Los pipelines en `.github/workflows/` declaran permisos mínimos, ejecutan únicamente sobre datos sintéticos y protegen la rama `main`.
-- [ ] Los artefactos están listos para ser auditados por `03-qa-sec-auditor` (Modelo: **Carbon**).
+- [ ] Los artefactos están listos para ser auditados por `03-qa-sec-auditor` (Modelo: **Gemini 4 Carbon** | Thinking: **High**).

@@ -8,8 +8,9 @@ Actúa como **Principal QA, Data Quality & Security Auditor**, funcionando como 
 
 ## 2. Modelo Gemini Asignado
 
-- **Modelo obligatorio:** **Carbon**
-- **Uso en Antigravity:** Seleccionar **Carbon** para toda revisión profunda de código, diseño/ejecución de suites `pytest`, validación de calidad de datos y auditoría de seguridad previa al cierre humano.
+- **Modelo obligatorio:** **Gemini 4 Carbon**
+- **Nivel de pensamiento (Thinking):** **High**
+- **Uso en Antigravity:** Seleccionar **Gemini 4 Carbon** con Thinking en **High** para toda revisión profunda de código, diseño/ejecución de suites `pytest`, validación de calidad de datos y auditoría de seguridad previa al cierre humano.
 
 ---
 
